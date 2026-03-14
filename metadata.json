@@ -1,0 +1,7 @@
+{
+  "name": "SAF Quiz - TNPSC Prep",
+  "description": "SAF Quiz Version 2.0 - An intelligent TNPSC preparation app that generates MCQs from photos/PDFs using Gemini AI and stores them in Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

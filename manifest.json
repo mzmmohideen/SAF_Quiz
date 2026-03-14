@@ -1,0 +1,31 @@
+
+{
+  "name": "SAF Quiz - TNPSC Prep",
+  "short_name": "SAF Quiz",
+  "description": "AI-Powered TNPSC Preparation App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4338ca",
+  "theme_color": "#1e1b4b",
+  "icons": [
+    {
+      "src": "/images/saf_logo.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/saf_logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/saf_logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
